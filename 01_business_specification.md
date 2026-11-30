@@ -40,7 +40,7 @@ Kunden möchten bequem und kontinuierlich Zugriff auf relevante Inhalte, ohne ei
 
 ## 3. Geschäftsmodell
 
-**Grundprinzip:**
+### Grundprinzip
 
 Ein Kunde schließt ein Abonnement ab und erhält regelmäßig Zugriff auf Zeitschrifteninhalte, solange er bezahlt.
 Je länger das Abonnement abgeschlossen wird und je höher der damit generierte Auftragswert ist, desto höherwertig sind die Prämien die angeboten werden.
@@ -64,7 +64,8 @@ Beispiel:
 
 Die Zuzahlung begleicht der Prämienempfänger bei der Lieferung der Prämie per Nachnahme.
 
-**Abonnement-Varianten:**
+### Abonnement-Varianten
+
  * **Mein-Abo**: Ein Abonnement, bei dem der Seitenbesucher eine Zeitschrift für sich selbst auswählt. Der Abonnent ist Zeitschriftenempfänger, Rechnungsempfänger sowie Prämienempfänger. Die Abonnement-Formen unterscheiden sich anhand der Laufzeit. Einzelne Abonnement-Formen können mit einem zusätzlichen Rabatt versehen sein. Beim Mein-Abo ist nur eine Person involviert.
  * **Prämien-Abo**: Beim Prämien-Abo kann eine Person einen Zeitschriftenempfänger werben. Der Abonnent ist Prämienempfänger, der Zeitschriftenempfänger ist der Rechnungsempfänger und bezahlt das Abonnement. Beim Prämien-Abo gibt es immer zwei beteiligte Personen.
  * **Geschenk-Abo**: Das Geschenk-Abo ermöglicht es, dass eine Person einer anderen ein Zeitschriften-Abonnement schenkt. Der Abonnent ist Rechnungsempfänger und Prämienempfänger. Der Zeitschriftenempfänger erhält die Zeitschrift. Beim Geschenk-Abo gibt es immer zwei beteiligte Personen.
@@ -75,7 +76,7 @@ Die Zuzahlung begleicht der Prämienempfänger bei der Lieferung der Prämie per
 | Prämien-Abo  | Werber      | Geworbener  | Geworbener          | Geworbener              | Werber             |
 | Geschenk-Abo | Schenkender | Beschenkter | Schenkender         | Beschenkter             | Schenkender        |
 
-**Anbieter:**
+### Anbieter
 
 Der Anbieter schließt den Abonnementvertrag mit dem Kunden. Unsere Anträge werden an den Anbieter (PVZ) weitergereicht. Die Antragsweitergabe ist nicht Teil dieser Spezifikation. Der Anbieter kümmert sich um die Auslieferung und die Verwaltung des Abonnements.
 
